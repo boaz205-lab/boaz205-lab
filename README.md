@@ -45,6 +45,6 @@ I’m especially interested in:
 
 ## Connect
 
-[![Email](https://img.shields.io/badge/-Email-8F00FF?style=flat-square&logo=gmail&logoColor=white)](mailto:wboaz.pc@gmail.com)
+[![Email](https://img.shields.io/badge/-Email-8F00FF?style=flat-square&logo=gmail&logoColor=white)](mailto:boazobondo25@proton.me)
 
 > One bug at a time, learning by building.
