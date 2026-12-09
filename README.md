@@ -30,16 +30,13 @@ I'm especially interested in:
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,flask,react,linux,nginx,supabase,ubuntu,discord&perline=9" alt="Tools and frameworks" />
+    <img src="https://skillicons.dev/icons?i=git,github,flask,react,linux,nginx,supabase,ubuntu&perline=8" alt="Tools and frameworks" />
   </a>
 </p>
 
 ## Connect
 
-<p align="center">
-  <a href="mailto:boazobondo25@proton.me">
-    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email Boaz" />
-  </a>
-</p>
+[![Email](https://img.shields.io/badge/Email-8F00FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:boazobondo25@proton.me)
+![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 
 > One bug at a time, learning by building.
