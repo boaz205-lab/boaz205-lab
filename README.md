@@ -1,67 +1,73 @@
 <div align="center">
 
-# Hi, I'm Boaz 👋
+# Hey 👋 What's Up?
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=8F00FF&center=true&vCenter=true&width=650&lines=Software+Builder;Automation+%26+Scripting;Always+Learning+%26+Building" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=00C8FF&center=true&vCenter=true&width=650&lines=Software+Builder;Automation+%26+Scripting;Always+Learning+%26+Building" alt="Typing introduction" />
 
-I turn ideas into practical projects and enjoy solving real problems through code.
-
-[![Email](https://img.shields.io/badge/Email-8F00FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:boazobondo25@proton.me)
-![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+**TS · PY · C · CPP · JS · JAVA · HTML · CSS · BASH**
 
 </div>
 
-## 🚀 About Me
+## System Overview
 
-- 💻 Interested in web development, software engineering, automation, and scripting
-- 🧠 Learning by building practical, readable, and maintainable projects
-- 🔐 Exploring system tools, Linux, and security-related technologies
-- 🎯 Focused on steady improvement and solving one problem at a time
+```text
+┌─────────────────────┬──────────────────────────────┬─────────────────────┐
+│      ABOUT BOAZ     │        ACTIVE FOCUS          │       CONNECT       │
+├─────────────────────┼──────────────────────────────┼─────────────────────┤
+│ Web development     │ Building practical projects  │ Email               │
+│ Software engineering│ Improving problem-solving    │ Discord             │
+│ Automation & scripts│ Learning clean, efficient code│ GitHub            │
+└─────────────────────┴──────────────────────────────┴─────────────────────┘
+```
 
-## 🛠️ Featured Projects
+<div align="center">
 
-| Project | What it does | Stack |
+[![Email](https://img.shields.io/badge/Email-8F00FF?style=flat-square&logo=gmail&logoColor=white)](mailto:boazobondo25@proton.me)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/boaz205-lab)
+
+</div>
+
+## Languages
+
+<div align="center">
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,rust,c,cpp,bash&perline=9" alt="Programming languages" />
+</a>
+
+</div>
+
+## Tools & Frameworks
+
+<div align="center">
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=git,github,flask,react,linux,nginx,supabase,ubuntu&perline=8" alt="Tools and frameworks" />
+</a>
+
+</div>
+
+## Featured Projects
+
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| [**netiris**](https://github.com/boaz205-lab/netiris) | An exploration project for networking and system-focused development | `Explore` |
-| [**LibraryMS**](https://github.com/boaz205-lab/LibraryMS) | A library management system created for a group software project | `Visual Basic .NET` |
-| [**Shamba-Hai**](https://github.com/boaz205-lab/Shamba-Hai) | A Python project exploring practical software solutions | `Python` |
-| [**termtools-repo**](https://github.com/boaz205-lab/termtools-repo) | A collection of lightweight system tools | `Shell` |
+| [**netiris**](https://github.com/boaz205-lab/netiris) | Networking and system-focused exploration | `Explore` |
+| [**LibraryMS**](https://github.com/boaz205-lab/LibraryMS) | Library management system group project | `Visual Basic .NET` |
+| [**Shamba-Hai**](https://github.com/boaz205-lab/Shamba-Hai) | Practical Python project | `Python` |
+| [**termtools-repo**](https://github.com/boaz205-lab/termtools-repo) | Lightweight collection of system tools | `Shell` |
 
-## 💻 Languages
-
-<div align="center">
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,rust,c,cpp,bash&perline=9" alt="Programming languages: HTML, CSS, JavaScript, Python, Java, Rust, C, C++, and Bash" />
-</a>
-
-</div>
-
-## 🔧 Tools & Frameworks
+## GitHub Activity
 
 <div align="center">
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,flask,react,linux,nginx,supabase,ubuntu&perline=8" alt="Tools and frameworks: Git, GitHub, Flask, React, Linux, Nginx, Supabase, and Ubuntu" />
-</a>
+<img src="https://streak-stats.demolab.com?user=boaz205-lab&theme=tokyonight&hide_border=true&background=0D1117&ring=00C8FF&fire=00C8FF&currStreakLabel=00C8FF" alt="GitHub streak statistics" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=boaz205-lab&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=86400" alt="GitHub statistics" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=boaz205-lab&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Most used programming languages" />
 
 </div>
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=boaz205-lab&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=boaz205-lab&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
-
-</div>
-
-## 🌱 Currently
-
-- Building practical projects
-- Improving problem-solving and debugging skills
-- Learning cleaner and more efficient code
-- Exploring Linux and security-focused tools
 
 <div align="center">
 
