@@ -22,7 +22,7 @@ I turn ideas into practical projects and enjoy solving real problems through cod
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [**CHIP8**](https://github.com/boaz205-lab/CHIP8) | A CHIP-8 emulator project for exploring low-level software and virtual machines | `C` |
+| [**netiris**](https://github.com/boaz205-lab/netiris) | An exploration project for networking and system-focused development | `Explore` |
 | [**LibraryMS**](https://github.com/boaz205-lab/LibraryMS) | A library management system created for a group software project | `Visual Basic .NET` |
 | [**Shamba-Hai**](https://github.com/boaz205-lab/Shamba-Hai) | A Python project exploring practical software solutions | `Python` |
 | [**termtools-repo**](https://github.com/boaz205-lab/termtools-repo) | A collection of lightweight system tools | `Shell` |
