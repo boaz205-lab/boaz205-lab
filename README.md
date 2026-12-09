@@ -4,7 +4,7 @@
 
 # Hey, I'm Boaz
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=00C8FF&center=true&vCenter=true&width=650&lines=Software+Builder;Automation+%26+Scripting;Always+Learning+%26+Building" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=00C8FF&center=true&vCenter=true&width=700&lines=Software+Builder;Automation+%26+Scripting;Linux+%26+Security+Explorer;Always+Learning+%26+Building" alt="Animated typing introduction" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-boaz205--lab-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/boaz205-lab)
 [![Email](https://img.shields.io/badge/Email-8F00FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:boazobondo25@proton.me)
@@ -45,6 +45,18 @@ I'm a curious developer who enjoys turning ideas into working projects and impro
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=git,github,flask,react,linux,nginx,supabase,ubuntu&perline=8" alt="Tools and frameworks" />
 </a>
+
+</div>
+
+## GitHub Pac-Man
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/boaz205-lab/boaz205-lab/output/pacman-contribution-grid.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/boaz205-lab/boaz205-lab/output/pacman-contribution-grid.svg">
+  <img alt="Pac-Man animation eating the GitHub contribution grid" src="https://raw.githubusercontent.com/boaz205-lab/boaz205-lab/output/pacman-contribution-grid.svg" />
+</picture>
 
 </div>
 
