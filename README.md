@@ -15,25 +15,25 @@
 
 I'm a curious developer who enjoys turning ideas into working projects and improving through practice.
 
-- **Focus:** Web development, software engineering, automation, and scripting
+- **Focus:** Web development, software engineering, automation, networking, and scripting
 - **Location:** GitHub: [@boaz205-lab](https://github.com/boaz205-lab)
-- **Currently learning:** cleaner code, Linux tooling, and practical security concepts
+- **Currently learning:** cleaner code, Linux tooling, Go, and practical security concepts
 
 ## Featured Projects
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [**netiris**](https://github.com/boaz205-lab/netiris) | Networking and system-focused exploration | Explore |
-| [**LibraryMS**](https://github.com/boaz205-lab/LibraryMS) | Library management system group project | Visual Basic .NET |
+| [**netwatch**](https://github.com/boaz205-lab/netwatch) | Lightweight command-line network availability monitor | Go |
+| [**netiris**](https://github.com/boaz205-lab/netiris) | Networking and system-focused exploration | Python |
 | [**Shamba-Hai**](https://github.com/boaz205-lab/Shamba-Hai) | Practical Python project | Python |
-| [**termtools-repo**](https://github.com/boaz205-lab/termtools-repo) | Lightweight collection of system tools | Shell |
+| [**termtools-repo**](https://github.com/boaz205-lab/termtools-repo) | Lightweight collection of system tools | C++ |
 
 ## Languages
 
 <div align="center">
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,rust,c,cpp,bash&perline=9" alt="Programming languages" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,go,rust,c,cpp,bash&perline=10" alt="Programming languages" />
 </a>
 
 </div>
@@ -43,7 +43,7 @@ I'm a curious developer who enjoys turning ideas into working projects and impro
 <div align="center">
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,flask,react,linux,nginx,supabase,ubuntu&perline=8" alt="Tools and frameworks" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,flask,react,linux,nginx,supabase,ubuntu&perline=10" alt="Tools and frameworks" />
 </a>
 
 </div>
