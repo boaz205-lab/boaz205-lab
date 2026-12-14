@@ -60,15 +60,15 @@ I'm a curious developer who enjoys turning ideas into working projects and impro
 
 </div>
 
-## GitHub Activity
+## Stats
 
 <div align="center">
 
 <img width="49%" src="https://streak-stats.demolab.com?user=boaz205-lab&theme=github-dark-blue&hide_border=true" alt="GitHub streak statistics" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=boaz205-lab&show_icons=true&theme=github_dark&hide_border=true&count_private=true&cache_seconds=86400" alt="GitHub statistics" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=boaz205-lab&layout=compact&theme=github_dark&hide_border=true&cache_seconds=86400" alt="Top programming languages" />
-<img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=boaz205-lab&theme=github-compact&hide_border=true" alt="GitHub activity graph" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=boaz205-lab&layout=donut&custom_title=Top%20Languages%20by%20Contribution&theme=github_dark&hide_border=true&cache_seconds=86400" alt="Top languages by contribution" />
+<img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=boaz205-lab&custom_title=Daily%20Contributions&theme=github-compact&hide_border=true" alt="Daily contributions" />
 
 </div>
 
