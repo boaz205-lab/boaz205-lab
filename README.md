@@ -86,3 +86,15 @@ I'm a curious developer who enjoys turning ideas into working projects and impro
 > One bug at a time, learning by building.
 
 </div>
+
+## Source Stats
+
+<div align="center">
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=boaz205-lab&theme=github_dark" alt="Top languages by repository" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=boaz205-lab&theme=github_dark" alt="Top languages by commit" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=boaz205-lab&theme=github_dark" alt="GitHub source stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=boaz205-lab&theme=github_dark&utcOffset=0" alt="Commits by hour" />
+
+</div>
