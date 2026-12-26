@@ -32,7 +32,12 @@ Backend and systems engineer who enjoys turning ideas into working projects.
 | [**Shamba Hai**](https://github.com/boaz205-lab/Shamba-Hai) | English/Kiswahili assistant for smallholder farmers | React, FastAPI | ![last commit](https://img.shields.io/github/last-commit/boaz205-lab/Shamba-Hai?style=flat-square&label=) |
 | [**lanwarden**](https://github.com/boaz205-lab/lanwarden) | Watches ARP bindings and reports suspicious changes | Go | ![last commit](https://img.shields.io/github/last-commit/boaz205-lab/lanwarden?style=flat-square&label=) |
 | [**netwatch**](https://github.com/boaz205-lab/netwatch) | Network watchdog and heartbeat for remote hosts | Go | ![last commit](https://img.shields.io/github/last-commit/boaz205-lab/netwatch?style=flat-square&label=) |
-| [**termtools**](https://github.com/boaz205-lab/termtools-repo) | Lightweight system tools and scripts | Bash, C++ | ![last commit](https://img.shields.io/github/last-commit/boaz205-lab/termtools-repo?style=flat-square&label=) 
+| [**termtools**](https://github.com/boaz205-lab/termtools-repo) | Lightweight system tools and scripts | Bash, C++ | ![last commit](https://img.shields.io/github/last-commit/boaz205-lab/termtools-repo?style=flat-square&label=) |
+
+## Live Demos
+
+[![NetIris website](https://img.shields.io/badge/NetIris-Website-00C8FF?style=for-the-badge)](https://boaz205-lab.github.io/netiris/)
+[![Threat dashboard](https://img.shields.io/badge/NetIris-Threat_Dashboard-E5484D?style=for-the-badge)](https://boaz205-lab.github.io/netiris/dashboard/)
 
 ## Languages
 
@@ -66,10 +71,7 @@ Backend and systems engineer who enjoys turning ideas into working projects.
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=boaz205-lab&theme=github_dark&utcOffset=3" alt="Commits by hour" />
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=boaz205-lab&theme=github-compact&hide_border=true" alt="Contribution activity graph" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/boaz205-lab/boaz205-lab/output/snake-dark.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/boaz205-lab/boaz205-lab/output/snake.svg" />
-</picture>
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
 
 </div>
 
